@@ -24,6 +24,7 @@ SPA com roteamento client-side. Componentes em `src/components/`, páginas em `s
 ├── index.html                # Entry point HTML
 ├── PROJECT_CONTEXT.md        # Memória de contexto do projeto
 ├── GUIA_QA_PRIMEIRO_MES.md   # Guia do 1º mês como QA (telemedicina)
+├── PLANO_PRIMEIRO_SPRINT.md  # Plano dia a dia do 1º sprint (15 dias)
 ├── .github/workflows/ci.yml  # CI: unit + smoke (todo push/PR), E2E (main)
 └── src/
     ├── main.tsx              # Bootstrap (React + BrowserRouter)
