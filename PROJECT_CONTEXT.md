@@ -92,17 +92,16 @@ SPA com roteamento client-side. Componentes em `src/components/`, páginas em `s
 - ~~Vitest executava os arquivos do Playwright~~ resolvido com `include: ['src/**/*.{test,spec}.{ts,tsx}']`
 
 ## Pendências
-- [ ] Projeto não é repositório git ainda — não é possível rodar o CI até criar o repo e dar push
-- [ ] Workflow CI não testado no GitHub (precisa de repo + push para validar)
+- [ ] Nenhuma pendência no momento.
 
 ## Próximos passos
 Aguardando definição do usuário.
 
 ## Estado atual
-Projeto configurado com Vite + React + TypeScript + Tailwind v4 + Playwright + Vitest. 3 páginas funcionais, 2 componentes reutilizáveis, 7 testes E2E (2 `@smoke`) e 19 testes unitários passando. CI do GitHub Actions criado (unit + smoke por push, E2E na main). Guia do primeiro mês como QA criado.
+Projeto no GitHub (`github.com/JhonathanPinheiro/teste-playwright`, branch `main`). CI do GitHub Actions configurado e executando no push inicial. 3 páginas funcionais, 2 componentes reutilizáveis, 7 testes E2E (2 `@smoke`) e 19 testes unitários passando localmente. Guia do primeiro mês como QA criado.
 
 ## Última tarefa
-Criação do workflow GitHub Actions (3 jobs: unit, smoke, e2e) e do guia `GUIA_QA_PRIMEIRO_MES.md` com plano de 4 semanas para início como QA em telemedicina.
+Criação do repositório GitHub, commit inicial e push para `origin/main` (SSH). Remote configurado. CI executado pela primeira vez no push.
 
 ## Observações importantes
 - Playwright está configurado para Chromium apenas (pode-se adicionar Firefox/WebKit depois)
@@ -110,4 +109,5 @@ Criação do workflow GitHub Actions (3 jobs: unit, smoke, e2e) e do guia `GUIA_
 - Para rodar testes: `npm run test:e2e` (E2E), `npm test` (unitários)
 - Para rodar apenas smoke: `npx playwright test --grep "@smoke"`
 - Para abrir UI do Playwright: `npm run test:e2e:ui`
-- O projeto não é um repositório git — o CI só funcionará após `git init` + push para o GitHub
+- Remote: `git@github.com:JhonathanPinheiro/teste-playwright.git` (SSH)
+- Projeto usa npm; não commitar lockfiles de outros gerenciadores (pnpm já ocorreu uma vez)
