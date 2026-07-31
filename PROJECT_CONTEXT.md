@@ -98,10 +98,10 @@ SPA com roteamento client-side. Componentes em `src/components/`, páginas em `s
 Aguardando definição do usuário.
 
 ## Estado atual
-Projeto no GitHub (`github.com/JhonathanPinheiro/teste-playwright`, branch `main`). CI do GitHub Actions configurado e executando no push inicial. 3 páginas funcionais, 2 componentes reutilizáveis, 7 testes E2E (2 `@smoke`) e 19 testes unitários passando localmente. Guia do primeiro mês como QA criado.
+Projeto no GitHub (`github.com/JhonathanPinheiro/teste-playwright`, branch `main`). CI do GitHub Actions **validado com sucesso no primeiro push** (3 jobs: unit, smoke, e2e — todos verdes). 3 páginas funcionais, 2 componentes reutilizáveis, 7 testes E2E (2 `@smoke`) e 19 testes unitários passando. Guia do primeiro mês como QA criado.
 
 ## Última tarefa
-Criação do repositório GitHub, commit inicial e push para `origin/main` (SSH). Remote configurado. CI executado pela primeira vez no push.
+Validação do pipeline CI no GitHub Actions — todos os jobs passaram no push inicial (unit, smoke e e2e rodando em Linux).
 
 ## Observações importantes
 - Playwright está configurado para Chromium apenas (pode-se adicionar Firefox/WebKit depois)
